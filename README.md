@@ -1,6 +1,6 @@
 # PrinterPDF
 
-![Capture d'écran de l'application](<Capture d'écran 2026-12-01 081927.png>)
+![Capture d'écran de l'application](<PPDF>)
 
 Application Windows Forms (.NET Framework) permettant d’imprimer en série tous les fichiers PDF d’un dossier via **SumatraPDF**, sur l’imprimante sélectionnée.
 
